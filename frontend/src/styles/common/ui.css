@@ -1,0 +1,65 @@
+/* Utility classes - theme aware */
+
+.gsc-card {
+  transition: border-color 0.15s ease, transform 0.2s ease;
+}
+
+.gsc-card:hover {
+  border-color: rgba(6, 182, 212, 0.25);
+}
+
+.gsc-icon-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  padding: 6px;
+}
+
+.ui-page-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 2px;
+  letter-spacing: -0.01em;
+}
+
+.ui-page-subtitle {
+  margin: 0 0 16px;
+  color: var(--text-muted);
+  font-size: 0.8125rem;
+}
+
+.ui-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.ui-section-heading h6 {
+  margin: 0;
+}
+
+.ui-soft-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-default);
+  border-radius: 10px;
+  transition: border-color 0.15s ease;
+}
+
+.ui-soft-card:hover {
+  border-color: var(--border-strong);
+}
+
+.ui-muted {
+  color: var(--text-muted);
+}
+
+.ui-divider {
+  height: 1px;
+  background: var(--border-subtle);
+  border: none;
+  margin: 16px 0;
+}

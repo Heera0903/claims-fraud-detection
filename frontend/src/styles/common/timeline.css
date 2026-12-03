@@ -1,0 +1,94 @@
+/* Timeline - theme aware */
+
+.tl-wrapper {
+  padding: 8px 4px;
+}
+
+.tl-list {
+  position: relative;
+  padding-left: 8px;
+}
+
+.tl-list::before {
+  content: "";
+  position: absolute;
+  left: 15px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: linear-gradient(180deg, var(--accent), #14B8A6 55%, #10B981);
+  border-radius: 2px;
+  opacity: 0.25;
+}
+
+.tl-item {
+  position: relative;
+  display: flex;
+  gap: 14px;
+  padding-bottom: 18px;
+}
+
+.tl-item:last-child {
+  padding-bottom: 0;
+}
+
+.tl-node {
+  position: relative;
+  z-index: 1;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: var(--bg-card);
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  box-shadow: 0 0 0 4px var(--accent-bg);
+}
+
+.tl-node--approved { border-color: #10B981; color: #10B981; box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.10); }
+.tl-node--rejected { border-color: #EF4444; color: #EF4444; box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.10); }
+.tl-node--submitted { border-color: #F59E0B; color: #F59E0B; box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.10); }
+.tl-node--started { border-color: #14B8A6; color: #14B8A6; box-shadow: 0 0 0 4px rgba(20, 184, 166, 0.10); }
+.tl-node--note { border-color: #64748B; color: #64748B; box-shadow: 0 0 0 4px rgba(100, 116, 139, 0.08); }
+
+.tl-body {
+  flex: 1;
+  background: var(--bg-card);
+  border: 1px solid var(--border-default);
+  border-radius: 10px;
+  padding: 10px 14px;
+}
+
+.tl-body:hover {
+  border-color: var(--border-strong);
+}
+
+.tl-title {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.tl-description {
+  margin: 4px 0 0;
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+}
+
+.tl-actor {
+  font-weight: 600;
+  color: var(--accent-light);
+}
+
+.tl-date {
+  color: var(--text-dim);
+  font-size: 0.72rem;
+  white-space: nowrap;
+}

@@ -1,0 +1,87 @@
+/* Activity feed - theme aware */
+
+.af-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.af-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  transition: background 0.15s ease;
+}
+
+.af-item:hover {
+  background: var(--bg-hover);
+}
+
+.af-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-top: 5px;
+  flex-shrink: 0;
+}
+
+.af-dot--login { background: var(--accent); }
+.af-dot--case_assigned { background: #8B5CF6; }
+.af-dot--case_started { background: #14B8A6; }
+.af-dot--note_added { background: #64748B; }
+.af-dot--report_submitted { background: #F59E0B; }
+.af-dot--report_approved { background: #10B981; }
+.af-dot--report_rejected { background: #EF4444; }
+.af-dot--user_created { background: var(--accent); }
+.af-dot--user_updated { background: #8B5CF6; }
+.af-dot--user_deleted { background: #EF4444; }
+.af-dot--team_assigned { background: #14B8A6; }
+.af-dot--team_removed { background: #F59E0B; }
+.af-dot--analysis_completed { background: #3B82F6; }
+.af-dot--high_risk_detected { background: #EF4444; }
+
+.af-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.af-text {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  line-height: 1.45;
+}
+
+.af-username {
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.af-date {
+  color: var(--text-dim);
+  font-size: 0.72rem;
+  margin-top: 2px;
+}
+
+.af-empty {
+  color: var(--text-dim);
+  text-align: center;
+  padding: 20px 0;
+  font-size: 0.85rem;
+}
+
+.af-scroll {
+  max-height: 480px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.af-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+
+.af-scroll::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 2px;
+}

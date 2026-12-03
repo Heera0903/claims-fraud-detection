@@ -1,0 +1,20 @@
+/* Admin - theme aware */
+
+.adm-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  background: rgba(139, 92, 246, 0.2);
+  border: 1px solid rgba(139, 92, 246, 0.3);
+}
+
+.adm-actions {
+  border-left: 3px solid #8B5CF6;
+  background: rgba(139, 92, 246, 0.06);
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin-top: 12px;
+}

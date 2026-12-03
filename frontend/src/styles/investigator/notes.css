@@ -1,0 +1,75 @@
+/* Investigator notes + report forms - theme aware */
+
+.ins-notes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ins-note-item {
+  border: 1px solid var(--border-default);
+  border-left: 3px solid var(--accent);
+  border-radius: 8px;
+  padding: 12px 14px;
+  background: var(--bg-card);
+}
+
+.ins-note-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+
+.ins-note-author {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.ins-note-date {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.ins-note-content {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.ins-note-form {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ins-form-section {
+  margin-bottom: 16px;
+}
+
+.ins-report-block {
+  border: 1px solid var(--border-default);
+  border-radius: 8px;
+  padding: 16px;
+  background: var(--bg-subtle);
+  margin-bottom: 16px;
+}
+
+.ins-report-title {
+  margin: 0 0 8px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.ins-report-text {
+  margin: 0 0 12px;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  white-space: pre-wrap;
+  word-break: break-word;
+}

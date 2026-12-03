@@ -1,0 +1,29 @@
+# Java / Maven
+backend/target/
+*.class
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+
+# React / Node
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Healthcare sample datasets
+flask-api/sample_data/*.csv
+
+*.zip

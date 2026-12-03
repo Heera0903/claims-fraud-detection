@@ -1,0 +1,130 @@
+/* Notification bell + panel - theme aware */
+
+.nb-panel {
+  width: 380px;
+  max-width: calc(100vw - 32px);
+  border: 1px solid var(--border-default);
+  border-radius: 10px;
+  background: var(--bg-card);
+}
+
+.nb-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.nb-title {
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 0.875rem;
+}
+
+.nb-list {
+  max-height: 420px;
+  overflow-y: auto;
+  padding: 4px 0;
+}
+
+.nb-list::-webkit-scrollbar {
+  width: 4px;
+}
+
+.nb-list::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 2px;
+}
+
+.nb-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: background 0.1s ease;
+}
+
+.nb-item:hover {
+  background: var(--bg-hover);
+}
+
+.nb-item--unread {
+  background: var(--accent-bg);
+}
+
+.nb-item--unread:hover {
+  background: var(--accent-light);
+  opacity: 0.9;
+}
+
+.nb-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: var(--accent-bg);
+  color: var(--accent);
+}
+
+.nb-item--unread .nb-icon {
+  background: var(--accent);
+  color: #FFFFFF;
+}
+
+[data-theme="light"] .nb-item--unread .nb-icon {
+  color: #FFFFFF;
+}
+
+.nb-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.nb-title-text {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.nb-message {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+  margin-top: 2px;
+}
+
+.nb-date {
+  font-size: 0.6875rem;
+  color: var(--text-dim);
+  margin-top: 3px;
+}
+
+.nb-empty {
+  text-align: center;
+  color: var(--text-dim);
+  padding: 28px 16px;
+  font-size: 0.8125rem;
+}
+
+.nb-footer {
+  border-top: 1px solid var(--border-subtle);
+  padding: 8px 12px;
+  text-align: right;
+}
+
+.nb-bell {
+  transition: color 0.15s ease;
+}
+
+.nb-bell:hover {
+  color: var(--accent);
+}
+
+.nb-bell--active {
+  color: var(--accent);
+}

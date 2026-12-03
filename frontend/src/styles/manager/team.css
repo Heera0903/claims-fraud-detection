@@ -1,0 +1,84 @@
+/* Team page - theme aware */
+
+.team-kpi-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.team-kpi {
+  background: var(--bg-card);
+  border: 1px solid var(--border-default);
+  border-radius: 10px;
+  padding: 16px 18px;
+}
+
+.team-kpi-label {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  font-weight: 600;
+}
+
+.team-kpi-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.team-activity-list {
+  display: flex;
+  flex-direction: column;
+  max-height: 520px;
+  overflow: auto;
+}
+
+.team-activity-item {
+  display: flex;
+  gap: 12px;
+  padding: 12px 4px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.team-activity-item:last-child {
+  border-bottom: none;
+}
+
+.team-activity-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-top: 5px;
+  flex-shrink: 0;
+}
+
+.team-activity-dot--login { background: var(--accent); }
+.team-activity-dot--case_assigned { background: #8B5CF6; }
+.team-activity-dot--case_started { background: #14B8A6; }
+.team-activity-dot--note_added { background: #64748B; }
+.team-activity-dot--report_submitted { background: #F59E0B; }
+.team-activity-dot--report_approved { background: #10B981; }
+.team-activity-dot--report_rejected { background: #EF4444; }
+
+.team-activity-text {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.team-activity-username {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.team-activity-date {
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  margin-top: 2px;
+}
+
+.team-last-login-empty {
+  color: var(--text-dim);
+}
